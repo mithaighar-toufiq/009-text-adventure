@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;background:#101a12;color:#e8e0c8;font-family:Georgia,serif}
+header{padding:20px 5vw 6px;display:flex;gap:15px;align-items:center;max-width:880px;margin:auto}
+.logo{width:54px;height:54px}h1{margin:0;font-size:clamp(24px,4vw,36px)}
+.badge{background:#c8a13a;color:#101a12;font:700 12px Arial;padding:3px 10px;border-radius:11px;vertical-align:middle}
+main{max-width:880px;margin:auto;padding:16px 5vw 46px}
+.hud{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+.stat{background:#1b2a1e;border:1px solid #35503a;border-radius:10px;padding:10px 15px;font-family:Arial;font-size:14px}
+.bar{width:150px;height:10px;background:#0a120b;border-radius:6px;overflow:hidden;display:inline-block;vertical-align:middle;margin-left:8px}
+.bar i{display:block;height:100%;background:#7db35c;transition:width .3s}
+.story{background:#f0e6cc;color:#2a2113;border-radius:6px;padding:28px clamp(20px,5vw,40px);box-shadow:0 10px 30px rgba(0,0,0,.45);min-height:230px}
+.story h2{margin-top:0;color:#4a3512}.story p{line-height:1.75;font-size:17px}
+.choices{display:grid;gap:11px;margin-top:20px}
+.choices button{text-align:left;background:#1e3322;color:#e8e0c8;border:1px solid #4a6b4f;border-radius:10px;padding:15px 18px;font:16px Georgia,serif;cursor:pointer}
+.choices button:hover:not(:disabled){background:#2a4630}.choices button:disabled{opacity:.45;cursor:not-allowed}
+.log{margin-top:24px;font-family:Arial;font-size:13px;color:#9db39b;line-height:1.7}
+.log b{color:#c8a13a}
+#restart{background:#c8a13a;color:#101a12;border:0;border-radius:9px;padding:12px 20px;font-weight:800;cursor:pointer;margin-top:18px}
+.ending{font-size:20px;font-weight:700;color:#7a4d12}
+footer{text-align:center;padding:24px;color:#7d927d;font:13px Arial}
